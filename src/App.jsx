@@ -33,7 +33,7 @@ const App = () => {
           ? "bg-black text-white h-screen text-center"
           : "bg-white text-black h-screen text-center"
       }>
-      <h1>Hello World</h1>
+      <h1>Hello World Welcome</h1>
       <button
         type="button"
         onClick={handleTheme}
